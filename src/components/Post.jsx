@@ -7,7 +7,7 @@ const Post = ({ author, time, content, images, avatar, currentUser = "Tú" }) =>
   const [comments, setComments] = useState([]);
   const [newComment, setNewComment] = useState("");
 
-  // Like
+  
   const handleLike = () => {
     if (liked) {
       setLikes(likes - 1);
@@ -32,7 +32,7 @@ const Post = ({ author, time, content, images, avatar, currentUser = "Tú" }) =>
     }
   };
 
-  // Compartir
+ 
   const handleShare = () => {
     navigator.clipboard.writeText(window.location.href);
     setShares(shares + 1);
