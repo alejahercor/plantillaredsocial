@@ -18,7 +18,7 @@ const PostCreator = ({ onAddPost }) => {
 
     onAddPost(newPost);
 
-    // Limpiar inputs
+    
     setText("");
     setImage("");
   };

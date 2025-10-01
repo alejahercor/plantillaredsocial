@@ -1,4 +1,4 @@
-// src/components/InterestsCard.jsx
+
 import React from 'react';
 
 const InterestsCard = () => {
